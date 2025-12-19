@@ -1,5 +1,7 @@
-# CSE 216 Team Repo
-This is a team repository. It is intended for use during phase 1 and beyond.
+# CSE 216 
+
+## Project Description
+The Buzz is a lightweight social platform that enables employees to share short ideas with colleagues across the company. Users can post new ideas, attach files and links to provide additional context, view ideas submitted by others, and express support by liking or disliking each idea. Employees can also comment on ideas, edit their own comments on posts created by others, and manage and update their profile information within the platform. The Buzz supports secure authentication through Google OAuth, making logging in fast and convenient. Designed to be fast, simple, and accessible, The Buzz aims to provide a secure and scalable space where professional collaboration and idea-sharing can thrive as usage grows.
 
 ## Details
 - Semester: Fall 2025
@@ -11,17 +13,8 @@ This is a team repository. It is intended for use during phase 1 and beyond.
     - Tian Hao: tis227@lehigh.edu 
     - Siqi: siz227@lehigh.edu
     - Tom: tck227@lehigh.edu
-- Bitbucket Repository (git repo): https://bitbucket.org/ews2111/cse216_fa25_team_15
 - Jira Board URL: https://cse216-2025fa-team-15.atlassian.net/jira/software/projects/STAT/boards/1  
-- Backend URL:  team-15.dokku.cse.lehigh.edu OR team-stat.dokku.cse.lehigh.edu
-- Team Roles:
-    - Armin: Admin
-    - Tian Hao: Frontend
-    - Siqi: Backend
-    - Tom: PM
-
-## Description of Functionality
-As backend and frontend will show you, you are able to view posts, like posts, comment on posts, and edit your own comments. You can also see and comment on other users posts. Users are allowed to view or change their own SO and GI but cannot see or change other users SO and GI unless they are an admin. Users have the option to comment or post links and files.
+- Backend URL:  team-stat.dokku.cse.lehigh.edu
 
 ## Documentation
 
@@ -65,7 +58,3 @@ Additional JavaDoc-generated documentation found in ['javadoc'](./src/javadoc/in
     * got to /web
     * run sh deploy-local.sh
     * go to http://127.0.0.1:8080/
-
-
-## Project Description
-The Buzz is a lightweight social platform that enables employees to share short ideas with colleagues across the company. Users can post new ideas, view ideas submitted by others, and express support by liking or unliking each idea. The platform is designed to be fast, simple, and accessible from both web and mobile applications. As usage grows, The Buzz aims to provide a secure and scalable space where professional collaboration and idea-sharing can thrive.
