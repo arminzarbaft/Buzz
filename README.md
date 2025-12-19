@@ -1,4 +1,4 @@
-# CSE 216 
+# The Buzz
 
 ## Project Description
 The Buzz is a lightweight social platform that enables employees to share short ideas with colleagues across the company. Users can post new ideas, attach files and links to provide additional context, view ideas submitted by others, and express support by liking or disliking each idea. Employees can also comment on ideas, edit their own comments on posts created by others, and manage and update their profile information within the platform. The Buzz supports secure authentication through Google OAuth, making logging in fast and convenient. Designed to be fast, simple, and accessible, The Buzz aims to provide a secure and scalable space where professional collaboration and idea-sharing can thrive as usage grows.
