@@ -1,0 +1,264 @@
+commit c08d9aa751cc311debd71fecd7f7cc8675c2e287
+Author: arz328 <arz328@lehigh.edu>
+Date:   Fri Dec 5 15:22:09 2025 -0500
+
+    Added File ban/unban unit tests
+
+commit e45f8586a9ade9a5604811f85c2d71f6b1e11412
+Author: arz328 <arz328@lehigh.edu>
+Date:   Thu Dec 4 08:15:39 2025 -0500
+
+    added deleting file by id and deleting least recently used file
+
+commit f7cf5648613431ed0a8a6efc5ab1d53c45bff5d3
+Author: arz328 <arz328@lehigh.edu>
+Date:   Thu Dec 4 07:52:08 2025 -0500
+
+    added ban/unban feature for files
+
+commit 384503857cf17ac46a7d9de5c974d02982a0c8be
+Author: arz328 <arz328@lehigh.edu>
+Date:   Wed Dec 3 13:23:05 2025 -0500
+
+    added F to menu to display all files
+
+commit 4b23dca34e00910d4753a5e753c0dbb3979e05fb
+Author: arz328 <arz328@lehigh.edu>
+Date:   Wed Dec 3 13:00:57 2025 -0500
+
+    added create table to files
+
+commit 4aa41660a61027dacbe105266866bbb8ed25a9ad
+Author: arz328 <arz328@lehigh.edu>
+Date:   Tue Dec 2 22:38:11 2025 -0500
+
+    successfully prepopulated the Files table with mock data
+
+commit 0e951e87805de22c86fc9edd0b1ed85bac8f94aa
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Fri Nov 21 15:39:50 2025 -0500
+
+    Changed javadoc to be more robust, Removed mNotes
+
+commit 9016bad62a33743cab9832615613db7181137532
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Fri Nov 21 13:45:50 2025 -0500
+
+    Fixed views not being created and dropped properly
+
+commit d60197baeae95ee109e2c23554cece5e56ad6655
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Wed Nov 19 15:05:30 2025 -0500
+
+    added googleid column into admin post functionality
+
+commit e5d35134d884efa9486dcfa219e0e4cb58c60f49
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Tue Nov 18 18:44:27 2025 -0500
+
+    updated javadoc files, link is unchanged
+
+commit 83983089118783e549620e63695226cc69e21980
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Mon Nov 17 15:19:48 2025 -0500
+
+    Added mnotes to admin
+
+commit 25a74da3e838c7437d5865dd12f85bfddc7d08b8
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Fri Nov 14 16:46:22 2025 -0500
+
+    database changed so admin must change as well.
+
+commit 3d02cddcac4fd53b0d41f96fe7324594a6e3528c
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Fri Nov 14 15:39:05 2025 -0500
+
+    Added views and reformatted code
+
+commit a4c3d10c4243ec4ab14394510d62b6f96c623638
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Thu Nov 13 11:44:39 2025 -0500
+
+    attempted to refactor got nowhere; so have an error msg fix instead
+
+commit b3025f5fb6052da345cdc546b20be23bd78c06b7
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Mon Nov 10 16:49:08 2025 -0500
+
+    various fixes for formatting and modifications
+
+commit 9c40b93886ff7028cc8f5b952d8e45468a1406e8
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Mon Nov 10 16:29:17 2025 -0500
+
+    changed database tables so I had to modify and add stuff to admin
+
+commit 6761b9c12372d25ea4f0edc14f8f53ab1b304492
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Mon Nov 10 14:37:07 2025 -0500
+
+    added comments to explain what code functionality exists
+
+commit 6717cbbb52ba77b143081285f5837307b863c3b9
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Mon Nov 10 14:34:10 2025 -0500
+
+    allowing duplicates in the prepopulate process is a feature not a bug since users can post multiple posts of the same thing and comment the same thing over and over again, the admins just need to filter and ban those posts
+
+commit 6e80c79f7300658de3f0d70bb4e48a0bb506935c
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Mon Nov 10 10:51:07 2025 -0500
+
+    database tables changed and so therefore admin sql must change as well
+
+commit c7f3e4dfadccf8a1a34f9bb1307b1b5e0d046ce1
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Sat Nov 8 14:15:34 2025 -0500
+
+    admin can now ban/unban posts, admin can now create all the tables needed in the ERD
+
+commit a3aa89e7798cc16a44e9ec61b428264b39ce53f7
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Fri Nov 7 16:32:40 2025 -0500
+
+    admin users can no longer ban other admins
+
+commit c0d5a6c0dc7c51a377aa5a39ad57084541aab85c
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Fri Nov 7 16:22:27 2025 -0500
+
+    fixed admin to no longer use testingTable and instead use our actual database tables
+
+commit 0a9cb6f4981450ae7468c73bb278a463697bee78
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Fri Nov 7 14:01:20 2025 -0500
+
+    refactored admin's main cli-loop to use a switch case rather than if else for faster performance
+
+commit 2a248eac19fb4e102aa174a64316beb22f963418
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Thu Nov 6 14:12:46 2025 -0500
+
+    fixed a bunch of things: formatting, refactored a little bit, and generally tidied up the code. I also made it so that admin users are able to ban users instead of changing passwords since that was described in the description for this phase
+
+commit a34aba7959d6ed256477fdb2ce88611aa4de5bdb
+Author: mark <markzhang0727@gmail.com>
+Date:   Sun Nov 2 17:57:19 2025 -0500
+
+    Wrote more comments
+
+commit fbacac3fbc64cb1de50402fe650c65d11972e4dd
+Author: mark <markzhang0727@gmail.com>
+Date:   Sun Nov 2 17:56:23 2025 -0500
+
+    Implement BCrypt password hashing and add documentation
+
+commit 06aacb382d84767125e7e7c19b6445a7a5f9c30d
+Author: mark <markzhang0727@gmail.com>
+Date:   Sun Nov 2 16:21:01 2025 -0500
+
+    Created the java doc and linked them to their README.md
+
+commit fe5ec8baadac1473f92626213fe222ff3a23ac02
+Author: mark <markzhang0727@gmail.com>
+Date:   Tue Oct 21 20:01:32 2025 -0400
+
+    Updated the field names for the new testing table
+
+commit 3b7d90b296f3364e04aa964d6b72a18434a03139
+Author: mark <markzhang0727@gmail.com>
+Date:   Fri Oct 17 16:14:21 2025 -0400
+
+    Updated column names for testing table
+
+commit c3388666ffcddbbaf9949010079ffb5db30be32a
+Author: mark <markzhang0727@gmail.com>
+Date:   Tue Oct 14 20:31:49 2025 -0400
+
+    Updated the pom.xml. Changd the groupID
+
+commit ecee7aed0416176a52c8735bb2d0e6d2444b5aab
+Author: mark <markzhang0727@gmail.com>
+Date:   Tue Oct 14 20:10:59 2025 -0400
+
+    Refactored admin folder. idea field not to exceed 512 characters
+
+commit 4286f2374609dd5520ad27e764b403649573441c
+Author: mark <markzhang0727@gmail.com>
+Date:   Tue Oct 14 19:44:13 2025 -0400
+
+    Refactored the admin folder to be the team name
+
+commit 680991d256a84f47ed9392c95591044f1ba42735
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Tue Oct 14 19:41:09 2025 -0400
+
+    Added tutorial admin branch code
+
+commit 096c686e8fef72df2605111680761456e812ffe4
+Merge: 02382a1 70e6e51
+Author: Thomas Kelly <tck227@lehigh.edu>
+Date:   Tue Oct 14 17:03:46 2025 -0400
+
+    Merge branch 'main' of bitbucket.org:ews2111/cse216_fa25_team_15
+
+commit 02382a1e962d0478a21b2369623e0819941e1953
+Author: Thomas Kelly <tck227@lehigh.edu>
+Date:   Tue Oct 14 17:03:28 2025 -0400
+
+    updated md file with backend
+
+commit 70e6e51b050fca530c084a1321c6c59ac3067137
+Author: mark <markzhang0727@gmail.com>
+Date:   Tue Oct 14 17:01:14 2025 -0400
+
+    Add system drawing
+
+commit a0a92854b42eb9ec3e4eb99256a4053e9fe50d1a
+Author: arz328 <arz328@lehigh.edu>
+Date:   Tue Oct 14 16:57:51 2025 -0400
+
+    added frontend UI pictures
+
+commit d3e5c64ce600395a780889a13ad2d863520232e0
+Author: arz328 <arz328@lehigh.edu>
+Date:   Tue Oct 14 16:44:26 2025 -0400
+
+    added backend url
+
+commit c5f19fff204d4afb7daf7884f57c354e0a3f9313
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Mon Oct 13 17:39:34 2025 -0400
+
+    added all the fields we need for now
+
+commit 710c0cec527005feb393e7f01321ee9b95049741
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Mon Oct 13 17:22:33 2025 -0400
+
+    Added contact info
+
+commit 106b031ed1ada241551ffe8287907db7d2444dd1
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Fri Oct 10 23:51:42 2025 -0400
+
+    formatting
+
+commit ae56bb98aa874f8216953fff375ab28df200b56d
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Fri Oct 10 23:49:19 2025 -0400
+
+    Added docs/README-phase1.md to the master branch as rubric states
+
+commit 20560817683ea5b8d832e9fbe45d72299b7973a3
+Author: Tian Hao Sheng <tis227@lehigh.edu>
+Date:   Fri Oct 10 23:43:20 2025 -0400
+
+    Updated readme with rubric info
+
+commit e779942c700d66ac3f8a9139e50f77b7ede6a789
+Author: ews211 <ews211@lehigh.edu>
+Date:   Fri Oct 10 23:27:18 2025 -0400
+
+    Initialized repository with a rudimentary README and .gitignore

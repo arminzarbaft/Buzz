@@ -1,0 +1,73 @@
+<!DOCTYPE html />
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>STAT</title>
+        <script src="./app.js"></script>
+        <link rel="stylesheet" href="./app.css" />
+        <link href="https://fonts.googleapis.com/css?family=Fresca" rel="stylesheet">
+
+    </head>
+
+    <body> 
+        <nav class="navbar">
+            <div class="nav-left">
+                <input type="text" placeholder="Search..." class="search-bar" />
+            </div>
+
+            <div class="nav-center">
+                <h1 class="nav-title">STAT</h1>
+            </div>
+
+            <div class="nav-right">
+                <button class="login-btn">Log In</button>
+            </div>
+        </nav>
+        <div id="addElement">
+            <label>User</label>
+            <input type="text" id="newTitle" />
+            <label>Message</label>
+            <textarea id="newMessage"></textarea>
+            <button id="addButton">Post</button>
+            <button id="addCancel">Cancel</button>
+        </div>
+        <div id="editElement">
+            <h3>Edit an Entry</h3>
+            <label>User</label>
+            <input type="text" id="editTitle" />
+            <label>Message</label>
+            <textarea id="editMessage"></textarea>
+            <span id="editCreated"></span>
+            <input type="hidden" id="editId" />
+            <button id="editButton">Update</button>
+            <button id="editCancel">Cancel</button>
+        </div>
+        <div id="showElements">
+            <!-- <h3>All Messages</h3> -->
+             <div id="navPadding"></div>
+            <button id="showFormButton">+</button>
+            <div id="messageList"></div>
+        </div>
+        <!-- <div id="data"></div> -->
+        <!-- let's put our todo-app at the bottom of the page, for fun -->
+        <!-- <hr /> -->
+        <!-- <app-root></app-root> -->
+    </body>
+
+    <script>
+        // function changeText() {
+        //     document.getElementById("demo").innerHTML = "Greetings, PLANET!";
+        // }
+        // window.addEventListener('load', function() {
+        //     fetch('/messages')
+        //         .then(response => response.json())                 // could use .then(response => response.text())
+        //         .then(json => {console.log(json); return json;})   // could use .then(text => console.log(text));
+        //         .then(json => document.getElementById("data").innerHTML = "The data is " + JSON.stringify(json))        
+        //         .catch(error => console.error(error));
+        // });
+    </script>
+
+</html>

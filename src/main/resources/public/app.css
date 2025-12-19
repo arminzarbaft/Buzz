@@ -1,0 +1,351 @@
+/* switch the default font for the body, and remove top/bottom/left/right margin */
+body {
+    font-family: 'Fresca', sans-serif;
+    margin: 0;
+}
+
+/* font, color, and alignment for the titles of the three displayable regions */
+h3 {
+    background-color: #DDD;
+    font-size: 24pt;
+    font-weight: bold;
+    height: 42px;
+    text-align: center;
+}
+
+/* Make the button for adding a message hover in the top right */
+/* #showFormButton {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+} */
+
+
+
+
+/*New stuff*/
+#messageList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.message-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    background: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem 1.5rem;
+    transition: transform 0.15s ease-in-out;
+}
+
+.message-card:hover {
+    transform: translateY(-2px);
+}
+
+.message-user {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #555;
+}
+
+.message-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+.message-text {
+    flex: 3;
+    word-wrap: break-word;
+    font-size: 1rem;
+    color: #333;
+}
+
+.like-section {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.likebtn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 1.4rem;
+    transition: transform 0.1s;
+}
+
+.likebtn:hover {
+    transform: scale(1.2);
+}
+
+.likecount {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+
+
+.delbtn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: #b00;
+}
+
+.delbtn:hover {
+    transform: scale(1.2);
+}
+
+#navPadding{
+  padding-top: 50px;
+}
+/*New stuff*/
+
+/*add post page*/
+#addElement {
+  width: 50%;                    /* form takes half the screen width */
+  margin: 60px auto;              /* centered horizontally */
+  padding: 24px 32px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+
+/* Label styling */
+#addElement label {
+  font-weight: 600;
+  color: #333;
+  margin-top: 6px;
+  padding-bottom: 10px;
+  padding-top: 15px;
+}
+
+/* User input box */
+#addElement input[type="text"] {
+  width: 100%;
+  height: 3em; 
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+#addElement input[type="text"]:focus {
+  border-color: #000;
+  outline: none;
+}
+
+/* Message textarea (4x taller than input) */
+#addElement textarea {
+  width: 100%;
+  height: 12em; /* about 4x the height of input */
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: none;
+  transition: border-color 0.2s;
+}
+
+#addElement textarea:focus {
+  border-color: #000;
+  outline: none;
+}
+
+/* Buttons container (optional for layout) */
+#addElement button {
+  width: 48%;
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #000;
+  color: #fff;
+  transition: background 0.15s ease, transform 0.1s ease;
+  margin-top: 8px;
+}
+
+#addElement button:hover {
+  background: #222;
+  transform: translateY(-2px);
+}
+
+#addElement button:active {
+  transform: translateY(0);
+}
+
+/* Arrange Post and Cancel side-by-side */
+#addButton, #addCancel {
+  display: inline-block;
+  width: 48%;
+}
+
+#addButton {
+  float: right;
+}
+
+#addCancel {
+  float: left;
+}
+
+#showFormButton {
+  position: fixed;               /* stays fixed while scrolling */
+  bottom: 24px;                  /* distance from bottom edge */
+  right: 24px;                   /* distance from right edge */
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  /* make it larger and perfectly circular */
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+
+  /* colors */
+  background: #000;              /* black background */
+  color: #fff;                   /* white text */
+  font-size: 36px;               /* larger plus sign */
+  line-height: 1;
+
+  /* remove default styles */
+  border: none;
+  padding: 0;
+  cursor: pointer;
+
+  /* visual polish */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s;
+  z-index: 1000;                 /* stay above everything else */
+}
+
+/* Hover / active / focus states */
+#showFormButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+  background: #222;
+}
+
+#showFormButton:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+#showFormButton:focus {
+  outline: 3px solid rgba(255, 255, 255, 0.2);
+  outline-offset: 3px;
+}
+
+
+/* Basic navbar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 0.75rem 1.5rem;
+  color: white;
+  position: relative;
+}
+
+/* Center the title perfectly */
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Search bar on left */
+.search-bar {
+  padding: 0.5rem 0.75rem;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+/* Right side login button */
+.login-btn {
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 20px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #ddd;
+}
+
+
+/* The main screen table should have some space to the left */
+#messageList {
+    margin-left: 15px;
+}
+
+/* The table should be wider than it absolutely needs to be */
+table {
+    width: 500px;
+}
+
+/* alternate color of table rows */
+tr:nth-child(even) {background: #CCC}
+tr:nth-child(odd) {background: #888}
+
+/* make table row height a bit bigger than necessary */
+tr {
+    height: 15px;
+}
+
+/* make the second column of the table wide */
+td:nth-child(2) {width: 75%;}
+
+
+/* make the form elements wide, and force a line break after each */
+input, label, textarea {
+    display: block;
+    width: 200px;
+}
+
+/* put some space between textareas and the buttons that follow them */
+textarea {
+    margin-bottom: 5px;
+}
+
+/* put some left space before form elements */
+label, input, textarea, #addButton, #editButton {
+    margin-left: 15px;
+}
+
+/* custom formatting for the span where we put the creation date */
+#editCreated {
+    display: block;
+    margin-bottom: 5px;
+    margin-left: 15px;
+}

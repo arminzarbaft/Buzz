@@ -1,0 +1,142 @@
+<!DOCTYPE html />
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <title>The Buzz 🐝</title>
+    <script src="./app.js"></script>
+    <link rel="stylesheet" href="./app.css" />
+    <link href="https://fonts.googleapis.com/css?family=Fresca" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Login section (visible until user signs in) -->
+    <div id="login-section" style="text-align:center; margin-top:80px;">
+        <nav class="navbar">
+            <div class="nav-center">
+                <h1 class="nav-title">The Buzz 🐝</h1>
+            </div>
+        </nav>
+        <h2>Welcome to The Buzz 🐝</h2>
+        <p>Please sign in to continue</p>
+        <div id="g_id_signin"></div>
+    </div>
+
+    <!-- Main App (hidden until logged in) -->
+    <div id="app" style="display:none;">
+        <nav class="navbar">
+            <div class="nav-left">
+                <h1 class="nav-title">The Buzz 🐝</h1>
+            </div>
+
+            <div class="nav-right">
+                <button id="profileBtn" class="profile-button">
+                    <img id="profileBtnImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23ddd'/%3E%3Ctext x='50' y='55' text-anchor='middle' font-size='40' fill='%23999'%3E👤%3C/text%3E%3C/svg%3E" alt="Profile" />
+                </button>
+                <button class="login-btn" id="logoutButton">Log Out</button>
+            </div>
+        </nav>
+
+        <div id="addElement" style="display:none;">
+            <label>Message</label>
+            <textarea id="newMessage"></textarea>
+            <button id="addPostButton">Post</button>
+            <button id="addCancel">Cancel</button>
+        </div>
+
+        <div id="editElement" style="display: none;">
+            <h3>Edit an Entry</h3>
+            <label>User</label>
+            <input type="text" id="editTitle" />
+            <label>Message</label>
+            <textarea id="editMessage"></textarea>
+            <span id="editCreated"></span>
+            <input type="hidden" id="editId" />
+            <button id="editButton">Update</button>
+            <button id="editCancel">Cancel</button>
+        </div>
+
+        <div id="showElements">
+            <div id="navPadding"></div>
+            <button id="showFormButton">+</button>
+            <div id="messageList"></div>
+        </div>
+
+        <div id="commentElements" style="display: none;">
+            <button id="backButton" class="back-btn">← Back</button>
+            <div id="originalPost"></div>
+            <label>Comment</label>
+            <textarea id="newComment"></textarea>
+            <!-- File upload for comments will be added dynamically -->
+            <button id="addButton">Post Comment</button>
+            <div id="commentsList"></div>
+        </div>
+
+        <div id="editCommentElement" style="display:none;">
+            <h3>Edit Comment</h3>
+            <textarea id="editCommentInput"></textarea>
+            <input type="hidden" id="editCommentId" />
+            <button id="saveEditedCommentBtn">Save</button>
+            <button id="cancelEditCommentBtn">Cancel</button>
+        </div>
+
+        <div id="profilePage" style="display:none; padding: 20px;">
+            <button id="profileBackButton" class="back-btn">← Back</button>
+            <div class="profile-card">
+                <img id="profilePic" class="profile-pic">
+                <h2 id="profileName"></h2>
+                <p id="profileEmail"></p>
+                <h2 id="profileName"></h2>
+                <p id="profileEmail"></p>
+
+                <label for="genderSelect">Gender Identity:</label>
+                <select id="genderSelect">
+                    <option value="">Select...</option>
+                    <option value="female">Female</option>
+                    <option value="male">Male</option>
+                    <option value="non-binary">Non-binary</option>
+                    <option value="transgender">Transgender</option>
+                    <option value="other">Other</option>
+                    <option value="prefer-not-to-say">Prefer not to say</option>
+                </select>
+
+                <label for="orientationSelect">Sexual Orientation:</label>
+                <select id="orientationSelect">
+                    <option value="">Select...</option>
+                    <option value="heterosexual">Heterosexual</option>
+                    <option value="homosexual">Homosexual</option>
+                    <option value="bisexual">Bisexual</option>
+                    <option value="pansexual">Pansexual</option>
+                    <option value="asexual">Asexual</option>
+                    <option value="other">Other</option>
+                    <option value="prefer-not-to-say">Prefer not to say</option>
+                </select>
+
+                <button id="saveProfileBtn">Save Profile</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Google sign-in SDK -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="./app.js"></script>
+</body>
+
+<script>
+    // function changeText() {
+    //     document.getElementById("demo").innerHTML = "Greetings, PLANET!";
+    // }
+    // window.addEventListener('load', function() {
+    //     fetch('/messages')
+    //         .then(response => response.json())                 // could use .then(response => response.text())
+    //         .then(json => {console.log(json); return json;})   // could use .then(text => console.log(text));
+    //         .then(json => document.getElementById("data").innerHTML = "The data is " + JSON.stringify(json))
+    //         .catch(error => console.error(error));
+    // });
+</script>
+
+</html>

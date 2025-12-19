@@ -1,0 +1,21 @@
+{
+  "name": "simple-message-board",
+  "version": "1.0.0",
+  "description": "A tutorial that shows how to use npm and TypeScript while building a simple message board that uses a restful backend along the way",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@types/jasmine": "^5.1.9",
+    "jasmine-core": "^5.10.0",
+    "simple-message-board": "file:"
+  },
+  "devDependencies": {
+    "typedoc": "^0.28.14",
+    "typescript": "^5.9.2"
+  }
+}

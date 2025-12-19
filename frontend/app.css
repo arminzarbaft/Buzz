@@ -1,0 +1,1144 @@
+/* switch the default font for the body, and remove top/bottom/left/right margin */
+body {
+  font-family: 'Fresca', sans-serif;
+  margin: 0;
+}
+
+/* font, color, and alignment for the titles of the three displayable regions */
+h3 {
+  background-color: #DDD;
+  font-size: 24pt;
+  font-weight: bold;
+  height: 42px;
+  text-align: center;
+}
+.navbar {
+    height: 60px; /* Reduced height */
+    padding: 0.5rem 1rem; /* Reduced padding */
+}
+
+.nav-title {
+    font-size: 1.5rem; /* Smaller title */
+}
+
+/* Ensure content starts below navbar */
+#showElements,
+#profilePage,
+#commentElements,
+#addElement,
+#editElement,
+#editCommentElement {
+    padding-top: 70px; /* Reduced to match smaller navbar */
+}
+
+/* Make back button clearly visible below navbar */
+.back-btn {
+    margin-top: 20px;
+    margin-left: 20px;
+    position: relative;
+    z-index: 100;
+}
+
+/* Optional: Make profile page content narrower */
+.profile-card {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* NEW STUFF */
+
+.link-attachment {
+    margin: 10px 0;
+    padding: 8px;
+    background-color: #f0f8ff;
+    border-radius: 5px;
+    border: 1px solid #cce7ff;
+}
+
+.link-attachment a {
+    color: #0066cc;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.link-attachment a:hover {
+    text-decoration: underline;
+}
+
+.link-attachment .link-icon {
+    font-size: 1.2em;
+}
+
+/* Link styling */
+.message-link, .comment-link, .text-link {
+    color: #007bff;
+    text-decoration: none;
+    cursor: pointer;
+    word-break: break-all;
+}
+
+.message-link:hover, .comment-link:hover, .text-link:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/* File attachment styling */
+.file-attachment, .comment-file-attachment {
+    margin: 10px 0;
+    padding: 8px 12px;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.file-attachment a, .comment-file-attachment a {
+    color: #495057;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.file-attachment a:hover, .comment-file-attachment a:hover {
+    color: #007bff;
+    text-decoration: underline;
+}
+
+/* File upload button styling */
+#uploadButton, #commentUploadButton {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: all 0.2s;
+}
+
+#uploadButton:hover, #commentUploadButton:hover {
+    background-color: #e9ecef;
+    border-color: #ced4da;
+}
+
+/* Cache status indicator */
+.cache-indicator {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    z-index: 1000;
+    opacity: 0.7;
+}
+
+/* Media preview styles */
+.media-preview {
+    max-width: 100%;
+    margin: 10px 0;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.media-preview img, .media-preview video {
+    max-width: 300px;
+    max-height: 200px;
+    border-radius: 4px;
+}
+
+/* File type icons */
+.file-icon {
+    font-size: 1.2em;
+    margin-right: 5px;
+}
+
+/* Login Page Styles - Minimal & Clean */
+#login-section {
+    min-height: 100vh;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+#login-section .navbar {
+    background: transparent;
+    box-shadow: none;
+    margin-bottom: 2rem;
+}
+
+#login-section .nav-title {
+    font-size: 2.5rem;
+    color: #1a1a1a;
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.login-container {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    border: 1px solid #e1e5e9;
+}
+
+.login-container h2 {
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.login-container p {
+    color: #666;
+    margin-bottom: 2rem;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+/* Google Sign-in Button Styling */
+#g_id_signin {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+/* Remove all the decorative elements and animations */
+.bee-decoration {
+    display: none;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .login-container {
+        padding: 2rem;
+        margin: 1rem;
+    }
+    
+    #login-section .nav-title {
+        font-size: 2rem;
+    }
+}
+
+/* Make Google button blend better */
+.g_id-signin {
+    border-radius: 6px !important;
+}
+
+
+/* Make the button for adding a message hover in the top right */
+/* #showFormButton {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+} */
+.profile-button{
+  background-color: transparent;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border-color: transparent;
+  cursor: pointer;
+  margin: 0px;
+}
+.profile-button img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Profile card container */
+.profile-card {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fefefe;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Profile picture */
+.profile-pic {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+  border: 2px solid #ffd700;
+}
+
+/* Profile headings */
+.profile-card h2 {
+  margin: 10px 0 5px;
+  font-family: 'Fresca', sans-serif;
+}
+
+.profile-card p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* Dropdowns */
+.profile-card select {
+  width: 90%;
+  padding: 10px 12px;
+  margin: 10px 0 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  font-family: 'Fresca', sans-serif;
+  cursor: pointer;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Dropdown focus/hover effect */
+.profile-card select:focus {
+  outline: none;
+  border-color: #ffd700;
+  box-shadow: 0 0 5px rgba(255, 215, 0, 0.6);
+}
+
+/* Save profile button */
+#saveProfileBtn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffd700;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#saveProfileBtn:hover {
+  background-color: #ffcc00;
+  transform: translateY(-2px);
+}
+
+#saveProfileBtn:active {
+  transform: translateY(0);
+}
+/* User Profile Page Styling */
+#userProfilePage {
+  padding: 20px;
+  margin-top: 80px; /* Account for navbar */
+}
+
+/* User Profile Card - matches existing profile-card styling exactly */
+#userProfilePage .profile-card {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fefefe;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Profile picture - matches existing exactly */
+#userProfilePage .profile-pic {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+  border: 2px solid #ffd700;
+}
+
+/* Profile headings - matches existing exactly */
+#userProfilePage .profile-card h2 {
+  margin: 10px 0 5px;
+  font-family: 'Fresca', sans-serif;
+}
+
+#userProfilePage .profile-card p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* Back button styling */
+#userProfilePage .back-btn {
+  background: #eee;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Fresca', sans-serif;
+}
+
+#userProfilePage .back-btn:hover {
+  background: #ddd;
+}
+
+/* Ensure proper spacing */
+#userProfilePage {
+  padding-top: 20px;
+}
+
+/* Make sure all main content sections have consistent spacing */
+#showElements,
+#profilePage,
+#userProfilePage,
+#commentElements,
+#addElement,
+#editElement,
+#editCommentElement {
+    padding-top: 20px;
+}
+
+/* Username links */
+.username-link {
+    color: #007bff;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.username-link:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/* User Profile Page Styling */
+#userProfilePage {
+  padding: 20px;
+  margin-top: 80px;
+}
+
+#userProfilePage .profile-card {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fefefe;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+#userProfilePage .profile-pic {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+  border: 2px solid #ffd700;
+}
+
+#userProfilePage .profile-card h2 {
+  margin: 10px 0 5px;
+  font-family: 'Fresca', sans-serif;
+}
+
+#userProfilePage .profile-card p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+#userProfilePage .back-btn {
+  background: #eee;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Fresca', sans-serif;
+}
+
+#userProfilePage .back-btn:hover {
+  background: #ddd;
+}
+/* Make sure the user profile page is properly positioned */
+#userProfilePage {
+    position: relative;
+    z-index: 100;
+    background: white;
+    min-height: 100vh;
+}
+
+/*New stuff*/
+#messageList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.message-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1rem 1.5rem;
+  transition: transform 0.15s ease-in-out;
+}
+
+.message-card:hover {
+  transform: translateY(-2px);
+}
+
+.message-user {
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #555;
+}
+
+.message-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.message-text {
+  flex: 3;
+  word-wrap: break-word;
+  font-size: 1rem;
+  color: #333;
+}
+
+.like-section,
+.dislike-section {
+  display: table-row;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.likebtn,
+.dislikebtn,
+.commentbtn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 22px;
+  transition: transform 0.2s;
+}
+
+.likebtn:hover,
+.dislikebtn:hover,
+.commentbtn:hover {
+  transform: scale(1.1);
+}
+
+#commentElements {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+  font-family: Arial, sans-serif;
+}
+
+#originalPost {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+#commentElements label {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 8px;
+  display: block;
+  color: #333;
+}
+
+#newComment {
+  width: 100%;
+  min-height: 90px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+#newComment:focus {
+  border-color: #4a90e2;
+}
+
+#addButton {
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #000000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#addButton:hover {
+  background: #2a2a2a;
+}
+
+#addButton:active {
+  background: #000000;
+}
+
+#commentsList {
+  margin-top: 30px;
+  border-top: 2px solid #eee;
+  padding-top: 20px;
+}
+
+.comment-item {
+  background: #f7f7f7;
+  padding: 14px 16px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  border-left: 4px solid #000000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.25s ease-out;
+}
+
+.comment-item .author {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.comment-item .text {
+  font-size: 15px;
+  color: #555;
+}
+
+#navPadding {
+  padding-top: 50px;
+}
+
+.back-btn {
+  background: #eee;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.back-btn:hover {
+  background: #ddd;
+}
+
+/*New stuff*/
+
+/*add post page*/
+#addElement {
+  width: 50%;
+  /* form takes half the screen width */
+  margin: 60px auto;
+  /* centered horizontally */
+  padding: 24px 32px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+
+/* Label styling */
+#addElement label {
+  font-weight: 600;
+  color: #333;
+  margin-top: 6px;
+  padding-bottom: 10px;
+  padding-top: 15px;
+}
+
+/* User input box */
+#addElement input[type="text"] {
+  width: 100%;
+  height: 3em;
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+#addElement input[type="text"]:focus {
+  border-color: #000;
+  outline: none;
+}
+
+/* Message textarea (4x taller than input) */
+#addElement textarea {
+  width: 100%;
+  height: 12em;
+  /* about 4x the height of input */
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: none;
+  transition: border-color 0.2s;
+}
+
+#addElement textarea:focus {
+  border-color: #000;
+  outline: none;
+}
+
+/* Buttons container (optional for layout) */
+#addElement button {
+  width: 48%;
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #000;
+  color: #fff;
+  transition: background 0.15s ease, transform 0.1s ease;
+  margin-top: 8px;
+}
+
+#addElement button:hover {
+  background: #222;
+  transform: translateY(-2px);
+}
+
+#addElement button:active {
+  transform: translateY(0);
+}
+
+/* Arrange Post and Cancel side-by-side */
+#addButton,
+#addCancel {
+  display: inline-block;
+  width: 48%;
+}
+
+#addButton {
+  float: right;
+}
+
+#addCancel {
+  float: left;
+}
+
+#showFormButton {
+  position: fixed;
+  /* stays fixed while scrolling */
+  bottom: 24px;
+  /* distance from bottom edge */
+  right: 24px;
+  /* distance from right edge */
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  /* make it larger and perfectly circular */
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+
+  /* colors */
+  background: #000;
+  /* black background */
+  color: #fff;
+  /* white text */
+  font-size: 36px;
+  /* larger plus sign */
+  line-height: 1;
+
+  /* remove default styles */
+  border: none;
+  padding: 0;
+  cursor: pointer;
+
+  /* visual polish */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s;
+  z-index: 1000;
+  /* stay above everything else */
+}
+
+/* Hover / active / focus states */
+#showFormButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+  background: #222;
+}
+
+#showFormButton:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+#showFormButton:focus {
+  outline: 3px solid rgba(255, 255, 255, 0.2);
+  outline-offset: 3px;
+}
+
+
+/* Basic navbar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 0.75rem 1.5rem;
+  color: white;
+  position: relative;
+}
+
+/* Center the title perfectly */
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Search bar on left */
+.search-bar {
+  padding: 0.5rem 0.75rem;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+/* Right side login button */
+.login-btn {
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 20px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #ddd;
+}
+
+
+/* The main screen table should have some space to the left */
+#messageList {
+  margin-left: 15px;
+}
+
+/* The table should be wider than it absolutely needs to be */
+table {
+  width: 500px;
+}
+
+/* alternate color of table rows */
+tr:nth-child(even) {
+  background: #CCC
+}
+
+tr:nth-child(odd) {
+  background: #888
+}
+
+/* make table row height a bit bigger than necessary */
+tr {
+  height: 15px;
+}
+
+/* make the second column of the table wide */
+td:nth-child(2) {
+  width: 75%;
+}
+
+
+/* make the form elements wide, and force a line break after each */
+input,
+label,
+textarea {
+  display: block;
+  width: 200px;
+}
+
+/* put some space between textareas and the buttons that follow them */
+textarea {
+  margin-bottom: 5px;
+}
+
+/* put some left space before form elements */
+label,
+input,
+textarea,
+#addButton,
+#editButton {
+  margin-left: 15px;
+}
+
+/* custom formatting for the span where we put the creation date */
+#editCreated {
+  display: block;
+  margin-bottom: 5px;
+  margin-left: 15px;
+}
+
+/* Enhanced Navbar Styles */
+.navbar {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-bottom: solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.nav-left {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.nav-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-title {
+    color: #ff6b35;
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Enhanced Search Bar */
+.search-bar {
+    padding: 0.75rem 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 25px;
+    font-size: 1rem;
+    width: 250px;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.search-bar:focus {
+    outline: none;
+    border-color: #ff6b35;
+    box-shadow: 0 0 10px rgba(255, 107, 53, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Enhanced Profile Button */
+.profile-button {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 3px solid #ff6b35;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: white;
+    padding: 0;
+}
+
+.profile-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(255, 107, 53, 0.4);
+}
+
+.profile-button img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Enhanced Login/Logout Buttons */
+.login-btn {
+    background: linear-gradient(45deg, #ff6b35, #ff8e53);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+}
+
+/* Enhanced Edit Comment Section */
+#editCommentElement {
+    max-width: 600px;
+    margin: 100px auto 2rem;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+#editCommentElement h3 {
+    color: #ff6b35;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+#editCommentInput {
+    width: 100%;
+    min-height: 150px;
+    padding: 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-family: inherit;
+    resize: vertical;
+    margin-bottom: 1.5rem;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+#editCommentInput:focus {
+    outline: none;
+    border-color: #ff6b35;
+    box-shadow: 0 0 15px rgba(255, 107, 53, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Edit Comment Buttons */
+#saveEditedCommentBtn, #cancelEditCommentBtn {
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    min-width: 120px;
+    margin: 0 0.5rem;
+}
+
+#saveEditedCommentBtn {
+    background: linear-gradient(45deg, #28a745, #20c997);
+    color: white;
+}
+
+#saveEditedCommentBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+}
+
+#cancelEditCommentBtn {
+    background: linear-gradient(45deg, #6c757d, #868e96);
+    color: white;
+}
+
+#cancelEditCommentBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(108, 117, 125, 0.4);
+}
+
+/* Button Container for Edit Comment */
+#editCommentElement .button-container {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+/* Enhanced Back Button */
+.back-btn {
+    background: linear-gradient(45deg, #6c757d, #868e96);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+}
+
+.back-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(108, 117, 125, 0.4);
+}
+
+#navPadding {
+    padding-top: 80px;
+}
+
+/* Add padding to all main content sections */
+#showElements,
+#commentElements,
+#addElement,
+#editElement,
+#editCommentElement,
+#profilePage {
+    padding-top: 20px;
+}
+
+/* Ensure the main app container has proper spacing */
+#app {
+    margin-top: 80px;
+}
+
+/* Specific padding for comment elements */
+#commentElements {
+    margin-top: 100px;
+}
+
+/* Specific padding for edit comment section */
+#editCommentElement {
+    margin-top: 120px;
+}
